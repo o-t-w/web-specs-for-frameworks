@@ -8,6 +8,8 @@ Web standard specifications/issues/ideas that may be of interest to maintainers 
 - [Dynamic markup revamp explainer](https://github.com/WICG/declarative-partial-updates/blob/main/dynamic-markup-revamped-explainer.md) from Chrome
 - [Out of order streaming](https://chromestatus.com/feature/5111042975465472). Landing in Chrome. Use `<template for>` and processing instruction ranges (`<?start>` and `<?end>` to update existing parts of the document without JS.
 
+<hr/>
+
 - [URLPatternList](https://github.com/whatwg/urlpattern/pull/166)
 Can be used to match many URLPatterns at once. This new interface can be used to easily create URL routers with a large number of patterns, without compromising on performance.
 
